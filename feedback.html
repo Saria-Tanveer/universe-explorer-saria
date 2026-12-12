@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback | Universe Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <section class="feedback-section">
+        <h1>Thank You for Exploring!</h1>
+
+        <p>
+            Thank you for watching and exploring my Universe Explorer website.
+            I hope you enjoyed your journey through the universe!
+        </p>
+
+        <h2>I'd Love to Hear Your Feedback</h2>
+
+        <form id="feedbackForm">
+
+            <label>Your Name</label>
+            <input type="text" id="visitorName"
+                   placeholder="Enter your name">
+
+            <label>How was your experience?</label>
+            <select id="rating" required>
+                <option value="">Select your rating</option>
+                <option>Excellent</option>
+                <option>Good</option>
+                <option>Average</option>
+                <option>Needs Improvement</option>
+            </select>
+
+            <label>Your Feedback</label>
+            <textarea id="feedbackMessage"
+                      placeholder="Share your thoughts..."
+                      required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+        <a href="index.html" class="home-btn">Back to Home</a>
+    </section>
+
+</body>
+</html>

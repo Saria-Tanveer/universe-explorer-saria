@@ -1,0 +1,1305 @@
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #050816;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+
+    background-color: #0b1025;
+    border-bottom: 1px solid #6c38ff;
+}
+
+.logo {
+    color: #a970ff;
+    font-size: 25px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #a970ff;
+}
+
+/* Home Section */
+
+.home {
+    height: 80vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 70% 40%,
+        #35146d 0%,
+        #111638 35%,
+        #050816 75%);
+}
+
+.home-content {
+    max-width: 700px;
+    padding: 20px;
+}
+
+.home h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.home h1 span {
+    color: #a970ff;
+}
+
+.home p {
+    font-size: 18px;
+    color: #c5c9e0;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Explore Button */
+
+#exploreBtn {
+    padding: 15px 30px;
+
+    background-color: #7b2cff;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#exploreBtn:hover {
+    background-color: #a970ff;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #7b2cff;
+}
+
+/* About Section */
+
+.about {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about h2 {
+    color: #a970ff;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+
+    color: #c5c9e0;
+    line-height: 1.8;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+
+    background-color: #0b1025;
+    color: #aaa;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home h1 {
+        font-size: 38px;
+    }
+
+}
+/* Featured Discoveries */
+
+.discoveries {
+    padding: 80px 8%;
+    text-align: center;
+    background: #080b1a;
+}
+
+.discoveries h2 {
+    font-size: 36px;
+    color: #b58aff;
+    margin-bottom: 15px;
+}
+
+.section-text {
+    color: #c5c9e0;
+    margin-bottom: 45px;
+}
+
+/* Cards Layout */
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Individual Card */
+
+.space-card {
+    width: 300px;
+    background: #11162b;
+    border: 1px solid #39265f;
+    border-radius: 18px;
+    overflow: hidden;
+
+    transition: 0.4s;
+}
+
+.space-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 0 25px #713cff70;
+    border-color: #a970ff;
+}
+
+/* Card Image */
+
+.space-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Card Heading */
+
+.space-card h3 {
+    color: #b58aff;
+    font-size: 23px;
+    margin: 20px 10px;
+}
+
+/* Card Description */
+
+.space-card p {
+    color: #c5c9e0;
+    line-height: 1.7;
+    padding: 0 20px;
+    margin-bottom: 25px;
+}
+
+/* Card Button */
+
+.card-btn {
+    display: inline-block;
+    text-decoration: none;
+
+    background: #713cff;
+    color: white;
+
+    padding: 12px 22px;
+    border-radius: 25px;
+
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.card-btn:hover {
+    background: #a970ff;
+    box-shadow: 0 0 15px #a970ff;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 768px) {
+
+    .discoveries {
+        padding: 50px 20px;
+    }
+
+    .discoveries h2 {
+        font-size: 28px;
+    }
+
+    .space-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+/* Amazing Space Facts */
+
+.space-facts {
+    padding: 80px 8%;
+    text-align: center;
+
+    background: linear-gradient(
+        180deg,
+        #080b1a,
+        #11102b
+    );
+}
+
+.space-facts h2 {
+    color: #b58aff;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.facts-intro {
+    color: #c5c9e0;
+    margin-bottom: 40px;
+}
+
+/* Facts Layout */
+
+.facts-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Individual Fact */
+
+.fact-box {
+    flex: 1;
+    min-width: 220px;
+    max-width: 320px;
+
+    padding: 30px 20px;
+
+    background: #17172f;
+    border: 1px solid #493078;
+    border-radius: 15px;
+
+    transition: 0.3s;
+}
+
+.fact-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #713cff55;
+}
+
+.fact-box h3 {
+    color: #c09aff;
+    margin-bottom: 20px;
+    font-size: 23px;
+}
+
+.fact-box p {
+    color: #d0d0e5;
+    line-height: 1.8;
+}
+
+/* Random Fact */
+
+.random-fact {
+    margin-top: 50px;
+    padding: 30px;
+}
+
+#factText {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+#factBtn {
+    padding: 14px 25px;
+
+    background: #813cff;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    cursor: pointer;
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+#factBtn:hover {
+    background: #a970ff;
+    box-shadow: 0 0 20px #813cff;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .space-facts {
+        padding: 50px 20px;
+    }
+
+    .space-facts h2 {
+        font-size: 28px;
+    }
+
+    .fact-box {
+        max-width: 100%;
+    }
+}
+/* Explore More Section */
+
+.explore-more {
+    padding: 90px 20px;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #35146d,
+            #090b1c 75%
+        );
+}
+
+.explore-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.explore-more h2 {
+    color: #c09aff;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.explore-more p {
+    color: #d0d0e5;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+#exploreMoreBtn {
+    padding: 15px 30px;
+
+    background: #813cff;
+    color: white;
+
+    border: none;
+    border-radius: 30px;
+
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#exploreMoreBtn:hover {
+    background: #a970ff;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #813cff;
+}
+
+/* Footer */
+
+.main-footer {
+    background: #070914;
+    border-top: 1px solid #482779;
+    padding: 50px 8% 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 35px;
+}
+
+.footer-about {
+    max-width: 300px;
+}
+
+.footer-about h2 {
+    color: #b58aff;
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+    color: #bfc2d6;
+    line-height: 1.8;
+}
+
+.footer-links,
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    color: #b58aff;
+    margin-bottom: 10px;
+}
+
+.footer-links a,
+.footer-social a {
+    color: #c5c9e0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+    color: #a970ff;
+    padding-left: 5px;
+}
+
+/* Copyright */
+
+.footer-bottom {
+    border-top: 1px solid #29243d;
+    margin-top: 40px;
+    padding-top: 20px;
+
+    text-align: center;
+    color: #9295aa;
+    font-size: 14px;
+}
+
+/* Responsive Footer */
+
+@media (max-width: 768px) {
+
+    .explore-more h2 {
+        font-size: 28px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+/* Solar System Hero */
+
+.solar-hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #080b20, #251044);
+}
+
+.solar-hero h1 {
+    font-size: 45px;
+    color: #b995ff;
+    margin-bottom: 20px;
+}
+
+.solar-hero p {
+    color: #ddd;
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+
+/* Sun Section */
+
+.sun-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.sun-section h2 {
+    color: #ffca65;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.sun-section p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #ddd;
+}
+
+
+/* Planets Section */
+
+.planets-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.planets-section h2 {
+    font-size: 35px;
+    color: #b995ff;
+    margin-bottom: 40px;
+}
+
+
+/* Planet Cards Container */
+
+.planet-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* Individual Planet Card */
+
+.planet-card {
+    background: #11172e;
+    border: 1px solid #553b89;
+    border-radius: 15px;
+    padding: 35px 20px;
+    transition: 0.3s;
+}
+
+.planet-card h3 {
+    color: #c5a5ff;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.planet-card p {
+    color: #ddd;
+    line-height: 1.6;
+}
+
+
+/* Hover Effect */
+
+.planet-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #713bce;
+    border-color: #a970ff;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+    .planet-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .planet-container {
+        grid-template-columns: 1fr;
+    }
+
+    .solar-hero h1 {
+        font-size: 32px;
+    }
+}
+.planet-btn {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #813cff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.planet-btn:hover {
+    background: #a970ff;
+    box-shadow: 0 0 15px #813cff;
+}
+
+.planet-info {
+    margin: 40px auto 0;
+    padding: 25px;
+    max-width: 700px;
+    background: #11172e;
+    color: #ddd;
+    border: 1px solid #813cff;
+    border-radius: 12px;
+    line-height: 1.8;
+    text-align: center;
+}
+/* Planet Images */
+.planet-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 20px;
+    background: transparent;
+    mix-blend-mode: normal;
+    transition: 0.3s;
+}
+
+.planet-card:hover img {
+    transform: scale(1.08);
+}
+/* ===== GALAXIES PAGE ===== */
+
+.galaxy-hero {
+    min-height: 350px;
+    padding: 100px 30px;
+    text-align: center;
+    background: linear-gradient(135deg, #080b20, #24104b, #080b20);
+}
+
+.galaxy-hero h1 {
+    font-size: 45px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.galaxy-hero h1 span {
+    color: #b68aff;
+}
+
+.galaxy-hero p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #ddd;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.galaxy-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #a66cff;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.galaxy-btn:hover {
+    background: #8745ee;
+    transform: scale(1.05);
+}
+
+
+/* Galaxy Introduction */
+
+.galaxy-intro {
+    padding: 60px 10%;
+    text-align: center;
+    color: white;
+}
+
+.galaxy-intro h2 {
+    color: #c39aff;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.galaxy-intro p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 1.8;
+    color: #ddd;
+    font-size: 17px;
+}
+
+
+/* Galaxy Cards Section */
+
+.galaxy-section {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.galaxy-section h2 {
+    color: #c39aff;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.galaxy-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+
+/* Individual Galaxy Card */
+
+.galaxy-card {
+    background: linear-gradient(145deg, #171b38, #0c1025);
+    border: 1px solid #6849a5;
+    border-radius: 20px;
+    padding: 25px 20px;
+    color: white;
+    transition: 0.3s;
+}
+
+.galaxy-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #7545c7;
+    border-color: #b68aff;
+}
+
+
+/* Galaxy Images */
+
+.galaxy-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.galaxy-card h3 {
+    color: #c39aff;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.galaxy-card p {
+    color: #ddd;
+    line-height: 1.6;
+    min-height: 80px;
+}
+
+
+/* Explore Button */
+
+.galaxy-explore {
+    background: #a66cff;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.galaxy-explore:hover {
+    background: #8745ee;
+    transform: scale(1.05);
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 1000px) {
+    .galaxy-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .galaxy-container {
+        grid-template-columns: 1fr;
+    }
+
+    .galaxy-hero h1 {
+        font-size: 32px;
+    }
+
+    .galaxy-hero {
+        padding: 70px 20px;
+    }
+}
+/* COSMIC WONDERS PAGE */
+
+.wonders-hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #090018, #180044, #080018);
+}
+
+.wonders-hero h1 {
+    font-size: 45px;
+    color: #c9a7ff;
+    margin-bottom: 20px;
+}
+
+.wonders-hero p {
+    color: #ddd;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 30px;
+}
+
+.wonder-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.wonder-btn:hover {
+    background: #a78bfa;
+    transform: scale(1.05);
+}
+
+.wonders-intro {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.wonders-intro h2,
+.wonders-section h2 {
+    color: #c9a7ff;
+    margin-bottom: 20px;
+}
+
+.wonders-intro p {
+    color: #ddd;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.wonders-section {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.wonders-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.wonder-card {
+    background: #120d25;
+    border: 1px solid #35245c;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.wonder-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #7545c5;
+}
+
+.wonder-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.wonder-card h3 {
+    color: #c9a7ff;
+    margin-bottom: 12px;
+}
+
+.wonder-card p {
+    color: #ddd;
+    line-height: 1.6;
+    font-size: 14px;
+    min-height: 110px;
+}
+
+.wonder-explore {
+    background: #7545c5;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.wonder-explore:hover {
+    background: #a78bfa;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+    .wonders-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .wonders-container {
+        grid-template-columns: 1fr;
+    }
+
+    .wonders-hero h1 {
+        font-size: 32px;
+    }
+
+    .wonders-hero {
+        padding: 70px 15px;
+    }
+}
+/* MISSIONS PAGE */
+
+.missions-hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #090018, #180044, #080018);
+}
+
+.missions-hero h1 {
+    font-size: 45px;
+    color: #c9a7ff;
+    margin-bottom: 20px;
+}
+
+.missions-hero p {
+    color: #ddd;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.mission-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #7545c5;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.mission-btn:hover {
+    background: #a78bfa;
+    transform: scale(1.05);
+}
+
+.missions-intro {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.missions-intro h2,
+.missions-section h2 {
+    color: #c9a7ff;
+    margin-bottom: 20px;
+}
+
+.missions-intro p {
+    color: #ddd;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.missions-section {
+    padding: 50px 7%;
+    text-align: center;
+}
+
+.missions-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.mission-card {
+    background: #120d25;
+    border: 1px solid #35245c;
+    border-radius: 15px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px #7545c5;
+}
+
+.mission-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.mission-card h3 {
+    color: #c9a7ff;
+    margin-bottom: 12px;
+}
+
+.mission-card p {
+    color: #ddd;
+    line-height: 1.6;
+    font-size: 14px;
+    min-height: 110px;
+}
+
+.mission-explore {
+    background: #7545c5;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mission-explore:hover {
+    background: #a78bfa;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .missions-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .missions-container {
+        grid-template-columns: 1fr;
+    }
+
+    .missions-hero h1 {
+        font-size: 32px;
+    }
+
+    .missions-hero {
+        padding: 70px 15px;
+    }
+}
+/* QUIZ PAGE */
+
+.quiz-hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #090018, #180044, #080018);
+}
+
+.quiz-hero h1 {
+    font-size: 45px;
+    color: #c9a7ff;
+    margin-bottom: 20px;
+}
+
+.quiz-hero p {
+    color: #ddd;
+    font-size: 18px;
+}
+
+.quiz-section {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.quiz-box {
+    background: #120d25;
+    border: 1px solid #7545c5;
+    box-shadow: 0 0 25px #35245c;
+    border-radius: 20px;
+    padding: 35px;
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+.quiz-box h2 {
+    color: #c9a7ff;
+    margin-bottom: 25px;
+}
+
+#question {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.quiz-option {
+    background: #21153d;
+    color: white;
+    border: 1px solid #7545c5;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quiz-option:hover {
+    background: #7545c5;
+    transform: scale(1.03);
+}
+
+.quiz-option:disabled {
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+.quiz-option.correct {
+    background: #176b43;
+}
+
+.quiz-option.wrong {
+    background: #922b38;
+}
+
+#quiz-feedback {
+    margin: 20px 0;
+    font-weight: bold;
+    color: #c9a7ff;
+    min-height: 24px;
+}
+
+.quiz-next {
+    background: #7545c5;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.quiz-next:hover {
+    background: #a78bfa;
+    transform: scale(1.05);
+}
+
+#quiz-score {
+    color: #ddd;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+    .quiz-hero h1 {
+        font-size: 32px;
+    }
+
+    .quiz-box {
+        padding: 20px;
+    }
+
+    .quiz-options {
+        grid-template-columns: 1fr;
+    }
+}
+.feedback-section {
+    max-width: 700px;
+    margin: 80px auto;
+    padding: 40px;
+    text-align: center;
+    background: rgba(15, 20, 50, 0.9);
+    border: 1px solid #7040ff;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(112, 64, 255, 0.3);
+}
+
+.feedback-section h1 {
+    color: #a78bfa;
+    font-size: 35px;
+}
+
+.feedback-section p {
+    color: #ddd;
+    line-height: 1.8;
+}
+
+.feedback-section h2 {
+    color: #fff;
+    margin-top: 30px;
+}
+
+#feedbackForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left;
+}
+
+#feedbackForm label {
+    color: #c4b5fd;
+}
+
+#feedbackForm input,
+#feedbackForm select,
+#feedbackForm textarea {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #7040ff;
+    background: #10152e;
+    color: white;
+}
+
+#feedbackForm textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+#feedbackForm button,
+.home-btn {
+    padding: 12px 20px;
+    background: #7040ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 25px;
+}
+
